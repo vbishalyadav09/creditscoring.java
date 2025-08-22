@@ -1,0 +1,16 @@
+writer.write("John Smith,28,45000,Good\n");
+                writer.write("Jane Doe,22,25000,Bad\n");
+                writer.write("Bob Johnson,35,65000,Fair\n");
+                writer.write("Alice Brown,19,12000,Bad\n");
+                writer.write("Charlie Wilson,45,80000,Good\n");
+                writer.write("Diana Davis,23,28000,Bad\n");
+                writer.write("Edward Miller,30,55000,Good\n");
+                writer.write("Fiona Garcia,21,150000,Fair\n");
+                writer.write("George Martinez,40,95000,Good\n");
+                writer.write("Helen Rodriguez,26,32000,Fair\n");
+                writer.write("Ivan Lopez,18,8000,Bad\n");
+                writer.write("Julia Anderson,33,48000,Good\n");
+                writer.write("Kevin Taylor,24,22000,Bad\n");
+                writer.write("Lisa Thomas,29,58000,Good\n");
+                writer.write("Michael Jackson,20,200000,Bad
+                
